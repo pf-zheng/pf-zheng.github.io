@@ -3,7 +3,7 @@
 }
 
 .content .news-item {
-  color: firebrick;
+  color: #000000;
 }
 
 .content .news-item .news-summary {
@@ -14,8 +14,33 @@
   color: #0047ab;
 }
 
-.content .current-role {
+.content .news-highlight {
   color: #0047ab;
+}
+
+.content .news-item a:link,
+.content .news-item a:visited {
+  color: #0047ab;
+}
+
+.content .news-item a:hover {
+  color: #005ce6;
+}
+
+.content .current-role {
+  color: #e65100;
+}
+
+.content .current-role a:link,
+.content .current-role a:visited,
+.content .bio-history a:link,
+.content .bio-history a:visited {
+  color: #e65100;
+}
+
+.content .current-role a:hover,
+.content .bio-history a:hover {
+  color: #ff6d00;
 }
 
 .email-img {

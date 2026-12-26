@@ -95,6 +95,10 @@ img {
   font-weight: 800;
 }
 
+.profile-role {
+  color: #e65100;
+}
+
 .profile-degree {
   margin-top: 18px;
 }
